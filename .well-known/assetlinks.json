@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.arfanmoch_lang.twa",
+        "sha256_cert_fingerprints": ["0A:D1:36:F2:F9:F0:2F:48:16:8B:2C:DE:F7:D5:3C:C0:E8:A4:65:23:F7:8F:8F:4D:28:CD:EB:D3:60:CE:A5:D4"]
+      }
+    }]
